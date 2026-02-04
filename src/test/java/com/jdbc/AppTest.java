@@ -24,4 +24,8 @@ class AppTest {
     void testAssertFalse() {
         assertEquals(2, 3);
     }
+    @Test
+    void testAssertTest() {
+        assertEquals(3, 3);
+    }
 }
