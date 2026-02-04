@@ -15,4 +15,9 @@ class AppTest {
     void testApp() {
         assertEquals(1, 1);
     }
+
+    @Test
+    void testAssertTrue() {
+        assertEquals(2, 2);
+    }
 }
